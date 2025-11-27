@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{title}} — My App</title>
+
+    <!-- Tailwind CDN (quick dev use) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- optional: favicon or custom css from /public -->
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+
+  <body class="min-h-screen bg-slate-50 text-slate-800">
+
+    <header class="bg-white shadow">
+      <div class="max-w-4xl mx-auto p-4 flex justify-between items-center">
+        <h1 class="text-xl font-semibold">My Express + hbs App</h1>
+        <nav class="space-x-4">
+          <a href="/" class="hover:underline">Home</a>
+          <a href="/about" class="hover:underline">About</a>
+          <a href="/contact" class="hover:underline">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-6">
+      <h2 class="text-2xl font-bold mb-4">Welcome</h2>
+      <p class="mb-4">This is the home page. Each .hbs file is a complete HTML page (no shared layout).</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="p-4 bg-white rounded shadow">
+          <h3 class="font-semibold">Feature A</h3>
+          <p class="text-sm text-slate-600">Example content styled with Tailwind.</p>
+        </div>
+        <div class="p-4 bg-white rounded shadow">
+          <h3 class="font-semibold">Feature B</h3>
+          <p class="text-sm text-slate-600">Another card.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="mt-8 py-4 text-center text-slate-500">
+      © {{year}}
+    </footer>
+
+  </body>
+</html>
